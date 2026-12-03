@@ -1,11 +1,42 @@
 {
   "atualizado": "2026-09-29",
+  "vinculos": {
+    "prazo-2026-12-04-cfc-domicilio-eletronico-desconto":"2026-11-27-cfc-domicilio-eletronico-desconto-anuidade-2027",
+    "prazo-2026-12-07-consulta-publica-ocpc-06":"2026-11-06-cvm-cpc-cfc-consulta-ocpc-06-pro-forma",
+    "prazo-2026-12-07-consultas-revisao-31-nbc-tg-34":"2026-11-12-cfc-cpc-cvm-consultas-revisao-31-nbc-tg-34",
+    "prazo-2026-12-09-desoneracao-gasolina-etanol":"2026-11-09-decreto-13159-prorroga-desoneracao-gasolina-etanol",
+    "prazo-2026-12-09-consulta-publica-altas-rendas":"2026-11-27-consulta-publica-altas-rendas-dividendos",
+    "prazo-2026-12-09-consulta-ipi-zona-franca":"2026-12-01-consulta-publica-ipi-zona-franca-2027",
+    "prazo-2026-12-11-consulta-ntep":"2026-11-09-mps-consulta-publica-ntep",
+    "prazo-2026-12-14-nfe-notas-tecnicas-simples-valor-liquido":"2026-11-12-svrs-adia-notas-tecnicas-nfe-14-12",
+    "prazo-2026-12-14-producao-nt-2026-004-cte":"2026-10-27-svrs-producao-nts-nfe-16-11-cte-14-12",
+    "prazo-2026-12-15-dere-segunda-fase":"2026-11-12-cgibs-adia-dere-dispensa-cnpj-produtor-rural",
+    "prazo-2026-12-16-jornada-42h-dois-repousos":"2026-11-12-stf-mantem-transicao-escala-6x1-jornada-42h",
+    "prazo-2026-12-16-consulta-sbce-atividades":"2026-11-16-fazenda-consulta-sbce-atividades-reguladas",
+    "prazo-2026-12-20-cancelamento-opcoes-simples-ibs-cbs":"2026-10-28-entenda-cancelamento-opcao-simples-regime-regular",
+    "prazo-2026-12-20-13o-segunda-parcela":"2026-11-23-entenda-13-salario-prazos-2026",
+    "prazo-2026-12-28-abono-salarial-2026":"2026-11-16-abono-salarial-2026-saque-28-12",
+    "prazo-2026-12-30-abono-salarial-lote-complementar":"2026-10-14-abono-salarial-lote-complementar",
+    "prazo-2026-12-30-editais-rfb-9-10-transacao":"2026-10-29-portaria-rfb-742-prorroga-editais-9-10",
+    "prazo-2026-12-31-pepc-40-pontos":"2026-11-27-cfc-pepc-40-pontos-31-12-2026",
+    "prazo-2027-01-01-mei-lc-238":"2026-10-21-lc-238-mei-teto-remissao",
+    "prazo-2027-01-01-nfse-ibs-cbs-locacao-condominio":"2026-11-13-ato-conjunto-7-adia-nfse-ibs-cbs-2027",
+    "prazo-2027-01-01-lc-239-corte-beneficios-20":"2026-11-24-lc-239-ajuste-fiscal-compensacao-beneficios",
+    "prazo-2027-01-15-esocial-nova-jornada":"2026-11-27-esocial-nova-jornada-prazo-15-01-2027",
+    "prazo-2027-01-20-operacao-farmacos-autorregularizacao":"2026-11-03-operacao-farmacos-ii-credito-presumido-pis-cofins",
+    "prazo-2027-01-29-transacao-fgts-pgfn":"2026-10-02-pgfn-transacao-dividas-fgts",
+    "prazo-2027-01-31-desenrola-mei-pequeno-valor":"2026-09-30-desenrola-mei-pequeno-valor",
+    "prazo-2027-01-31-anuidade-crc-15-desconto":"2026-11-27-cfc-domicilio-eletronico-desconto-anuidade-2027",
+    "prazo-2027-02-02-imposto-seletivo-inicio":"2026-11-05-mp-1399-imposto-seletivo-aliquotas-2027",
+    "prazo-2027-03-01-nfse-ibs-cbs-plataformas-digitais":"2026-11-13-ato-conjunto-7-adia-nfse-ibs-cbs-2027",
+    "prazo-2027-03-01-lc-239-corte-beneficios-noventena":"2026-11-24-lc-239-ajuste-fiscal-compensacao-beneficios",
+    "prazo-2027-03-31-defis-2026":"2026-11-24-resolucao-cgsn-196-simples-reforma"
+  },
   "prazos": [
     {"data":"2026-10-15","texto":"Opção pelo Simples Nacional para 2027"},
     {"data":"2026-10-30","texto":"Optantes do Simples: escolha do regime regular de IBS/CBS (jan–jun/2027) e regularização de pendências"},
     {"data":"2026-10-31","texto":"Cooperativas: opção pelo regime específico do IBS e da CBS"},
-    {"data":"2026-11-03","texto":"Abre a janela de cancelamento das opções (até 20/12/2026)"},
-    {"data":"2026-12-20","texto":"Último dia para cancelar as opções do Simples e do regime regular de IBS/CBS"}
+    {"data":"2026-11-03","texto":"Abre a janela de cancelamento das opções (até 20/12/2026)"}
   ],
   "itens": [
     {

@@ -59,12 +59,19 @@
       if(boxP){
         var ps=D.prazos.filter(function(p){return new Date(p.data+'T00:00:00')>=hoje}).sort(function(a,b){return a.data<b.data?-1:1});
         var lim=parseInt(boxP.dataset.limite||'99',10);
+        // Prazo ligado à notícia: campo "noticia" do próprio prazo ou, para os prazos antigos, a lista "vinculos" do noticias.json.
+        // Só vira link se a notícia existir no site (se ela for removida, o prazo volta a ser um cartão simples).
+        var temNot={};D.itens.forEach(function(i){if(i.id)temNot[i.id]=1});
+        var vinc=x[0].vinculos||{};
         ps.slice(0,lim).forEach(function(p){
           var dias=Math.round((new Date(p.data+'T00:00:00')-hoje)/864e5);
-          var c=el('div','prazo');
+          var nid=p.noticia||vinc[p.id];if(!temNot[nid])nid=null;
+          var c=el(nid?'a':'div',nid?'prazo prazo-link':'prazo');
+          if(nid)c.href='noticia.html?id='+encodeURIComponent(nid);
           var d=el('span','d gold-text',br(p.data).slice(0,5));c.appendChild(d);
           c.appendChild(el('span','t',p.texto));
           c.appendChild(el('span','n',dias===0?'é hoje':dias===1?'amanhã':'faltam '+dias+' dias'));
+          if(nid)c.appendChild(el('span','ver','Ler a notícia →'));
           boxP.appendChild(c);
         });
         if(!ps.length)boxP.appendChild(el('p','note','Nenhum prazo próximo registrado.'));
