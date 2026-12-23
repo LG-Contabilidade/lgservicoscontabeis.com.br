@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lgservicoscontabeis.com.br/sitemap.xml

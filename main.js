@@ -1,4 +1,6 @@
 (function(){
+  // Endereço oficial (canonical) das páginas de notícia e de artigo, para os buscadores não confundirem uma com a outra
+  function canonico(pag,id){var l=document.querySelector('link[rel="canonical"]');if(!l){l=document.createElement('link');l.rel='canonical';document.head.appendChild(l)}l.href='https://lgservicoscontabeis.com.br/'+pag+'?id='+encodeURIComponent(id)}
   // Menu no celular
   var btn=document.querySelector('.menu-btn'),nav=document.getElementById('nav');
   if(btn&&nav){btn.addEventListener('click',function(){var o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false')})}
@@ -164,6 +166,7 @@
       if(boxA){
         var id=new URLSearchParams(location.search).get('id'),a=A.filter(function(x){return x.id===id})[0];
         if(!a){boxA.innerHTML='';boxA.appendChild(el('p',null,'Artigo não encontrado. Veja a lista completa em '));var v=el('a',null,'Artigos');v.href='artigos.html';boxA.firstChild.appendChild(v);return}
+        canonico('artigo.html',a.id);
         document.title=a.titulo+' | LG Serviços Contábeis';
         var m=document.querySelector('meta[name="description"]');if(m)m.setAttribute('content',a.resumo);
         document.getElementById('artigo-eyebrow').textContent=(a.tema?a.tema+' · ':'')+(a.data?br(a.data):'');
@@ -187,6 +190,7 @@
       var D=juntar(x[0],x[1]),id=new URLSearchParams(location.search).get('id'),n=D.itens.filter(function(i){return i.id===id})[0];
       boxNo.innerHTML='';
       if(!n){document.getElementById('noticia-titulo').textContent='Notícia ainda não publicada';var p0=el('p',null,'Esta notícia ainda não entrou no site ou foi retirada. As notícias do dia costumam ser publicadas no fim da manhã: tente de novo mais tarde. Enquanto isso, veja as últimas notícias no ');var v=el('a',null,'Radar Tributário');v.href='noticias.html';p0.appendChild(v);p0.appendChild(document.createTextNode('.'));boxNo.appendChild(p0);return}
+      canonico('noticia.html',n.id);
       document.title=n.titulo+' | Radar Tributário | LG Serviços Contábeis';
       var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute('content',n.resumo);
       document.getElementById('noticia-eyebrow').textContent='Radar Tributário · '+editoriaDe(n);
