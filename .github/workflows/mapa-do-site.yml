@@ -1,0 +1,33 @@
+name: Mapa do site
+# Atualiza o sitemap.xml com as notícias e os artigos novos, todo dia às 8h20 e às 12h20 (horário de Brasília).
+on:
+  schedule:
+    - cron: '20 11 * * *'
+    - cron: '20 15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: mapa-do-site
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node .github/scripts/mapa-do-site.mjs
+      - name: Publicar se mudou
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add sitemap.xml
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mapa do site: inclui as publicações novas"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Envio feito por esta rotina não atualiza o GitHub Pages sozinho: pede a atualização
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
