@@ -149,7 +149,7 @@
       var est=x[0].map(function(a){return {href:a.url,data:a.data,tema:a.tema,titulo:a.titulo,resumo:a.resumo}});
       var ass=artigosAssinados(x[1]).map(function(a){return {href:'artigo.html?id='+encodeURIComponent(a.id),data:a.data,tema:a.tema,titulo:a.titulo,resumo:a.resumo}});
       var lim=parseInt(homeA.dataset.limite||'4',10);
-      ass.concat(est).sort(function(a,b){return a.data<b.data?1:-1}).slice(0,lim).forEach(function(a){
+      ass.concat(est).sort(function(a,b){return a.data<b.data?1:a.data>b.data?-1:0}).slice(0,lim).forEach(function(a){
         var c=el('a','card');c.href=a.href;c.style.textDecoration='none';c.style.color='inherit';
         c.appendChild(el('span','eyebrow',(a.tema?a.tema+' · ':'')+(a.data?br(a.data):'')));c.appendChild(el('h3',null,a.titulo));c.appendChild(el('p',null,a.resumo));
         var l=el('span',null,'Ler artigo');l.style.color='var(--gold-2)';c.appendChild(l);homeA.appendChild(c)});
@@ -159,10 +159,18 @@
   if(listaA||boxA){
     publicacoes().then(function(P){
       var A=artigosAssinados(P);
-      if(listaA){A.sort(function(a,b){return a.data<b.data?1:-1}).forEach(function(a){
-        var c=el('a','card');c.href='artigo.html?id='+encodeURIComponent(a.id);c.style.textDecoration='none';c.style.color='inherit';
+      // Lista completa (artigos estáticos do artigos.json + aprovados por e-mail), do mais recente para o mais antigo
+      if(listaA){fetch('artigos.json',{cache:'no-cache'}).then(function(r){return r.json()}).catch(function(){return null}).then(function(est){
+        if(!est)est=[];
+        var todos=A.map(function(a){return {href:'artigo.html?id='+encodeURIComponent(a.id),data:a.data,tema:a.tema,titulo:a.titulo,resumo:a.resumo}})
+          .concat(est.map(function(a){return {href:a.url,data:a.data,tema:a.tema,titulo:a.titulo,resumo:a.resumo}}));
+        if(!todos.length)return;
+        todos.sort(function(a,b){return a.data<b.data?1:a.data>b.data?-1:0});
+        listaA.innerHTML='';
+        todos.forEach(function(a){
+        var c=el('a','card');c.href=a.href;c.style.textDecoration='none';c.style.color='inherit';
         c.appendChild(el('span','eyebrow',(a.tema?a.tema+' · ':'')+(a.data?br(a.data):'')));c.appendChild(el('h3',null,a.titulo));c.appendChild(el('p',null,a.resumo));
-        var l=el('span',null,'Ler artigo');l.style.color='var(--gold-2)';c.appendChild(l);listaA.insertBefore(c,listaA.firstChild)})}
+        var l=el('span',null,'Ler artigo');l.style.color='var(--gold-2)';c.appendChild(l);listaA.appendChild(c)})})}
       if(boxA){
         var id=new URLSearchParams(location.search).get('id'),a=A.filter(function(x){return x.id===id})[0];
         if(!a){boxA.innerHTML='';boxA.appendChild(el('p',null,'Artigo não encontrado. Veja a lista completa em '));var v=el('a',null,'Artigos');v.href='artigos.html';boxA.firstChild.appendChild(v);return}
