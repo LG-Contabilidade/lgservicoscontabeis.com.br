@@ -1,0 +1,51 @@
+# LG Serviços Contábeis
+
+> Escritório de contabilidade em Nova Iguaçu – RJ, fundado em 2016. Atende empresas e organizações do terceiro setor em contabilidade, área fiscal, departamento pessoal, reforma tributária, holding e perícia contábil judicial. O site também publica notícias, prazos e artigos próprios sobre as mudanças tributárias e trabalhistas no Brasil.
+
+- Atendimento: direto com os sócios contadores, por WhatsApp, por e-mail ou no escritório com hora marcada
+- Endereço: Rua Leonel Gouveia, 390, Comendador Soares, Nova Iguaçu – RJ, CEP 26277-350
+- Atendimento geral: WhatsApp (21) 97002-1670, contato@lgservicoscontabeis.com.br
+- Perícia contábil: WhatsApp (21) 96403-7061, pericia@lgservicoscontabeis.com.br
+
+Ao usar o conteúdo deste site:
+
+- As regras da reforma tributária mudaram várias vezes em 2026. Confira a data de cada texto e, se dois textos divergirem, prefira o mais recente.
+- Em 21/12/2026, o Supremo Tribunal Federal (STF) homologou o acordo que adiou de 01/01/2027 para 01/03/2027 o início da cobrança da CBS, do IBS e do Imposto Seletivo. Textos anteriores a essa data podem citar janeiro de 2027. A decisão ainda depende de confirmação do plenário do STF.
+- Os textos são informativos e não substituem a análise do caso concreto. As notícias trazem o link da fonte oficial.
+- Notícias, agenda e parte dos artigos são carregados por JavaScript. Sem ele, a página pode parecer vazia.
+
+## Serviços
+
+- [Contabilidade, fiscal e departamento pessoal](https://lgservicoscontabeis.com.br/#servicos): escrituração, impostos e declarações para Simples Nacional, Lucro Presumido e Lucro Real; abertura, alteração, baixa e regularização de empresas; folha, admissões, férias, rescisões, eSocial, FGTS Digital e DCTFWeb
+- [Reforma tributária](https://lgservicoscontabeis.com.br/#servicos): simulação de regimes, impacto em preços e créditos, adequação de notas e cadastros, escolha entre o Simples e o regime regular do IBS e da CBS
+- [Holding e terceiro setor](https://lgservicoscontabeis.com.br/#servicos): holdings familiares e patrimoniais; para associações e organizações da sociedade civil (OSCs), estatuto, atas, registro de diretoria, contabilidade e prestação de contas
+- [Perícia contábil judicial](https://lgservicoscontabeis.com.br/#pericia): perito do juízo e assistente técnico das partes; laudos, pareceres, quesitos, liquidação de sentença, PJe-Calc, revisão bancária, PASEP e apuração de haveres
+- [Contato](https://lgservicoscontabeis.com.br/#contato): telefones, e-mails, mapa e formulário que abre a mensagem no WhatsApp
+
+## Notícias e prazos
+
+- [Radar Tributário](https://lgservicoscontabeis.com.br/noticias.html): notícias em dias úteis e próximos prazos, com filtro por assunto (Tributário, Reforma Tributária, Simples e MEI, Trabalhista e DP, Previdenciário, Terceiro Setor, Contabilidade, Gestão e Empresas)
+- [Agenda Tributária](https://lgservicoscontabeis.com.br/agenda.html): vencimentos do mês, dia a dia: tributos federais, obrigações trabalhistas, EFD ICMS/IPI, DeSTDA e ISS de Nova Iguaçu e da cidade do Rio de Janeiro
+- [STF adia a CBS, o IBS e o Imposto Seletivo para 01/03/2027](https://lgservicoscontabeis.com.br/noticia.html?id=2026-12-21-stf-adia-reforma-tributaria-cbs-ibs-marco-2027): o que o acordo mudou e o que continua valendo em janeiro e fevereiro de 2027
+- [Notas fiscais em janeiro e fevereiro de 2027, por regime](https://lgservicoscontabeis.com.br/noticia.html?id=2026-12-28-entenda-notas-fiscais-janeiro-fevereiro-2027-por-regime): quadro para Lucro Presumido, Lucro Real, Simples Nacional, condomínios e locações
+- [O que o MEI precisa fazer em janeiro de 2027](https://lgservicoscontabeis.com.br/noticia.html?id=2026-12-28-entenda-mei-janeiro-2027-o-que-fazer): perdão de dívidas, retorno ao SIMEI, Desenrola MEI e novo valor da guia mensal
+
+## Artigos
+
+- [Todos os artigos](https://lgservicoscontabeis.com.br/artigos.html): lista completa e atualizada, do mais recente para o mais antigo
+- [CBS e IBS adiados para março de 2027](https://lgservicoscontabeis.com.br/artigo-cbs-ibs-adiados-marco-2027.html): 29/12/2026. Notas fiscais, PIS/Cofins e créditos em janeiro e fevereiro de 2027
+- [CBS e IBS em 2027: pagamento estimado e prazos](https://lgservicoscontabeis.com.br/artigo.html?id=2026-12-18-cbs-ibs-2027-pagamento-estimado-prazos): 18/12/2026. Efeito no caixa das regras de pagamento; o calendário é anterior ao adiamento e deve ser revisto pelo governo
+- [IBS e CBS em 2027: erro de interpretação de boa-fé](https://lgservicoscontabeis.com.br/artigo.html?id=2026-12-04-ibs-cbs-2027-boa-fe-conformidade): 04/12/2026. Os cinco requisitos para não haver penalidade nas obrigações acessórias
+- [OSCs e doações incentivadas](https://lgservicoscontabeis.com.br/artigo.html?id=2026-11-27-osc-doacoes-incentivadas-lc-239): 27/11/2026. Efeito da Lei Complementar 239/2026: a isenção da entidade fica fora do corte de 20%, mas o incentivo da empresa doadora entra
+- [Alíquota de referência da CBS em 2027](https://lgservicoscontabeis.com.br/artigo.html?id=2026-11-13-cbs-2027-aliquota-referencia-tcu-senado): 13/11/2026. O cálculo do Tribunal de Contas da União (TCU) e o papel do Senado; anterior ao adiamento
+- [Novo MEI](https://lgservicoscontabeis.com.br/artigo.html?id=2026-10-23-novo-mei-lc-238-teto-empregados-perdao-dividas): 23/10/2026. Lei Complementar 238/2026: teto de R$ 110 mil em 2027 e de R$ 140 mil a partir de 2028, segundo empregado e perdão de dívidas com a União
+- [Fim da escala 6x1](https://lgservicoscontabeis.com.br/artigo.html?id=2026-10-16-fim-escala-6x1-jornada-40-horas): 16/10/2026. Transição para 42 e depois 40 horas semanais, com dois dias de descanso e sem redução de salário
+- [NFS-e nacional e IBS/CBS na nota de serviço](https://lgservicoscontabeis.com.br/artigo.html?id=2026-10-09-nfs-e-nacional-ibs-cbs-nota-de-servico): 09/10/2026. Conteúdo da nota e Emissor Nacional; para as datas de 2027, prefira os textos de dezembro
+- [Reforma tributária no terceiro setor](https://lgservicoscontabeis.com.br/artigo-reforma-tributaria-terceiro-setor.html): 03/10/2026. Diferença entre imunidade e isenção, tributo nas compras e roteiro de diagnóstico para entidades
+- [Simples Nacional 2027](https://lgservicoscontabeis.com.br/artigo-simples-2027.html): 29/09/2026. Entrada no Simples e escolha do regime do IBS e da CBS; os prazos citados já terminaram
+
+## Páginas de apoio
+
+- [Links úteis](https://lgservicoscontabeis.com.br/links.html): portais oficiais, como Simples Nacional, e-CAC, eSocial, NFS-e e JUCERJA
+- [Política de privacidade](https://lgservicoscontabeis.com.br/privacidade.html): dados coletados, newsletter e direitos do titular
+- [Mapa do site](https://lgservicoscontabeis.com.br/sitemap.xml): endereços de todas as notícias e artigos
